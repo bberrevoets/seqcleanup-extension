@@ -7,7 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## Attributors
 
 - **Bert Berrevoets** — Author (2026-08-27)
-- **Dependabot** — Dependency updates (PRs #1, #5–#8, #11, #14, #16, #17, #20, #21, #23, #25, #27, #29, 2026-08-27)
+- **Dependabot** — Dependency updates (PRs #1, #5–#8, #11, #14, #16, #17, #20, #21, #23, #25, #27, #29, #31, #32, 2026-08-27)
 - **Claude (Anthropic)** — Co-author (2026-08-27)
 
 ## [Unreleased]
@@ -64,6 +64,12 @@ Author: *Bert Berrevoets*
 - Bumped `vite` 8.3.6 → 8.3.8 (Dependabot, PR #29). Build tooling only; the release notes list no breaking changes and no security fixes.
   It also moves the bundler `rolldown` 1.2.16 → 1.2.19, which adds an optional WebAssembly fallback binding (`@rolldown/binding-wasm32-wasi`)
   and its helper packages, so the lockfile grows from 168 to 175 packages.
+- Bumped `vitest` 5.1.0 → 5.1.1 (Dependabot, PR #31). Test tooling only, a patch release.
+- Bumped `@types/node` 26.6.6 → 26.6.11, `vite` 8.3.8 → 8.4.0 and `vitest` 5.1.1 → 5.1.2 (Dependabot, PR #32). Build and test tooling
+  only, within the same majors; the Vite 8.4 release notes list no breaking changes and no security fixes. It also moves the bundler
+  `rolldown` 1.2.19 → 1.3.4, whose WebAssembly fallback binding no longer needs its six helper packages, and Vite gains an optional
+  Windows-only native addon (`napi-windows-process-start-time`), which its command line uses to report a Vite process that is already
+  running for the same project. The lockfile goes from 175 to 170 packages and the UI bundle shrinks from 304.39 to 303.89 kB.
 
 ### Fixed
 
