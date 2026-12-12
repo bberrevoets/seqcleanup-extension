@@ -7,7 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## Attributors
 
 - **Bert Berrevoets** — Author (2026-08-27)
-- **Dependabot** — Dependency updates (PRs #1, #5–#8, #11, #14, #16, #17, #20, #21, #23, #25, #27, #29, #31, #32, 2026-08-27)
+- **Dependabot** — Dependency updates (PRs #1, #5–#8, #11, #14, #16, #17, #20, #21, #23, #25, #27, #29, #31, #32, #34, 2026-08-27)
 - **Claude (Anthropic)** — Co-author (2026-08-27)
 
 ## [Unreleased]
@@ -70,6 +70,9 @@ Author: *Bert Berrevoets*
   `rolldown` 1.2.19 → 1.3.4, whose WebAssembly fallback binding no longer needs its six helper packages, and Vite gains an optional
   Windows-only native addon (`napi-windows-process-start-time`), which its command line uses to report a Vite process that is already
   running for the same project. The lockfile goes from 175 to 170 packages and the UI bundle shrinks from 304.39 to 303.89 kB.
+- Bumped `@vitejs/plugin-react` 6.3.0 → 6.3.1 and `vite` 8.4.0 → 8.4.1 (Dependabot, PR #34). Build tooling only, patch releases;
+  the release notes list no breaking changes and no security fixes. The plugin's helper `@rolldown/pluginutils` moves 1.0.1 → 1.1.1;
+  the bundler `rolldown` stays at 1.3.4 and the lockfile stays at 170 packages.
 
 ### Fixed
 
