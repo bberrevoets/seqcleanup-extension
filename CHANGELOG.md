@@ -7,7 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## Attributors
 
 - **Bert Berrevoets** — Author (2026-08-27)
-- **Dependabot** — Dependency updates (PRs #1, #5–#8, #11, #14, #16, #17, #20, #21, #23, #25, #27, #29, #31, #32, #34, 2026-08-27)
+- **Dependabot** — Dependency updates (PRs #1, #5–#8, #11, #14, #16, #17, #20, #21, #23, #25, #27, #29, #31, #32, #34, #36, #37, 2026-08-27)
 - **Claude (Anthropic)** — Co-author (2026-08-27)
 
 ## [Unreleased]
@@ -73,6 +73,14 @@ Author: *Bert Berrevoets*
 - Bumped `@vitejs/plugin-react` 6.3.0 → 6.3.1 and `vite` 8.4.0 → 8.4.1 (Dependabot, PR #34). Build tooling only, patch releases;
   the release notes list no breaking changes and no security fixes. The plugin's helper `@rolldown/pluginutils` moves 1.0.1 → 1.1.1;
   the bundler `rolldown` stays at 1.3.4 and the lockfile stays at 170 packages.
+- Bumped `@types/node` 26.6.11 → 26.6.12 and `vite` 8.4.1 → 8.4.2 (Dependabot, PR #36). Type definitions and build tooling only, patch
+  releases; the Vite release notes list no breaking changes and no security fixes. It also moves the bundler `rolldown` 1.3.4 → 1.4.0;
+  the lockfile stays at 170 packages and the UI bundle goes from 303.89 to 303.87 kB.
+- Bumped `typescript` 7.0.2 → 7.1.2 and `vite` 8.4.2 → 8.4.4 (Dependabot, PR #37). Build tooling only. TypeScript 7.1 is a minor release
+  of the native compiler: `ui/src` and `vite.config.ts` type-check without any source or `tsconfig` change, on Linux (CI) and on Windows.
+  It adds an optional compiler binary for Android (`@typescript/typescript-android-arm64`), so the lockfile grows from 170 to 171 packages.
+  The Vite release notes list no breaking changes and no security fixes; the bundler `rolldown` moves 1.4.0 → 1.5.1 and the UI bundle
+  shrinks from 303.87 to 302.60 kB.
 
 ### Fixed
 
