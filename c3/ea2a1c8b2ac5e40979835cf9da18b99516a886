@@ -1,0 +1,20 @@
+CHANGELOG.md
+  s_0a3841e76e5491::t_c32f3cd78f4302 86
+  s_0a3841e76e5491::t_d77d0a4284bae4 10,84-85,87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c3ea2a1c8b2ac5e40979835cf9da18b99516a886",
+  "prompts": {},
+  "sessions": {
+    "s_0a3841e76e5491": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3b249cd9-1d7d-4450-8e02-273d2e26309f",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "B.N. Berrevoets <bert@berrevoets.net>"
+    }
+  }
+}
