@@ -7,7 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## Attributors
 
 - **Bert Berrevoets** — Author (2026-08-27)
-- **Dependabot** — Dependency updates (PRs #1, #5–#8, #11, #14, #16, #17, #20, #21, #23, #25, #27, #29, #31, #32, #34, #36, #37, 2026-08-27)
+- **Dependabot** — Dependency updates (PRs #1, #5–#8, #11, #14, #16, #17, #20, #21, #23, #25, #27, #29, #31, #32, #34, #36, #37, #39, 2026-08-27)
 - **Claude (Anthropic)** — Co-author (2026-08-27)
 
 ## [Unreleased]
@@ -81,6 +81,10 @@ Author: *Bert Berrevoets*
   It adds an optional compiler binary for Android (`@typescript/typescript-android-arm64`), so the lockfile grows from 170 to 171 packages.
   The Vite release notes list no breaking changes and no security fixes; the bundler `rolldown` moves 1.4.0 → 1.5.1 and the UI bundle
   shrinks from 303.87 to 302.60 kB.
+- Bumped `@vitejs/plugin-react` 6.3.1 → 6.4.0 and `vite` 8.4.4 → 8.4.6 (Dependabot, PR #39). Build tooling only. The plugin's minor release
+  adds an option this project does not use (an experimental React Compiler transform for server-side rendering); the Vite patch releases
+  list bug fixes and small improvements, no breaking changes and no security fixes. The bundler `rolldown` moves 1.5.1 → 1.6.0 and the plugin's helper
+  `@rolldown/pluginutils` 1.1.1 → 1.1.2; the lockfile stays at 171 packages and the UI bundle shrinks from 302.60 to 301.74 kB.
 
 ### Fixed
 
